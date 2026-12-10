@@ -5,8 +5,8 @@
 ![Forecast%20Accuracy](https://img.shields.io/badge/2025%20External%20Validation-%2B0.1%25%20vs%20Published-2563EB?style=flat-square)
 ![Stack](https://img.shields.io/badge/Stack-Power%20BI%20%7C%20Python%20%7C%20H2O%20AutoML%20%7C%20scikit--learn-1B365D?style=flat-square)
 
-**Course:** BANL-6900-01 Analytics Capstone · University of New Haven (Tagliatela College of Engineering, Fall 2026)  
-**Corporate Sponsor:** Port Authority of New York & New Jersey (PANYNJ) — Armando Guzman, Program Manager  
+**Course:** BANL-6900-01 Analytics Capstone · University of New Haven  
+**Corporate Sponsor:** Port Authority of New York & New Jersey (PANYNJ)  
 **Faculty Advisor:** Dr. Pindaro Demertzoglou  
 **Team (Group 5):** **Kamalika Chinnathambi Jaganathan**, Emine Akgul, Vedapriya Nakka, Nista Sunuwar, Reshma Shaik
 
